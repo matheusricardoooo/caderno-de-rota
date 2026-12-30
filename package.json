@@ -1,0 +1,17 @@
+{
+  "name": "caderno-de-rota",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Caderno de Rota - Plataforma de turismo centralizada (MVP)",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "test:api": "npm run test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
